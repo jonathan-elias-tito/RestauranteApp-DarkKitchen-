@@ -33,3 +33,8 @@ spring.datasource.url=jdbc:mysql://localhost:3306/defaultdb?useSSL=false&serverT
 spring.datasource.username=root
 spring.datasource.password=SUA_SENHA_LOCAL
 spring.jpa.hibernate.ddl-auto=update
+
+## 👥 Contribuidores
+
+- **Jonathan Elias** ([@jonathan-elias-tito](https://github.com/jonathan-elias-tito))
+- **Kelvin** ([@Kel106914](https://github.com/Kel106914))
