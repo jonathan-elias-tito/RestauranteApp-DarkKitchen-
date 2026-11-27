@@ -33,10 +33,16 @@ spring.datasource.url=jdbc:mysql://localhost:3306/defaultdb?useSSL=false&serverT
 spring.datasource.username=root
 spring.datasource.password=SUA_SENHA_LOCAL
 spring.jpa.hibernate.ddl-auto=update
-
 ## 👥 Contribuidores
 
 - **Jonathan Elias** ([@jonathan-elias-tito](https://github.com/jonathan-elias-tito))
 - **Kelvin** ([@Kel106914](https://github.com/Kel106914))
-##
-Implementação em Ambiente Real: O sistema foi implementado e testado em operação por um período em um estabelecimento físico, com interface rodando em totem de autoatendimento e fluxo integrado ao atendimento e gestão do local, contando com a parceria do meu amigo e o apoio do proprietário do estabelecimento.
+
+## 🏪 Implementação em Ambiente Real
+
+O sistema foi implementado e testado em operação por um período em um estabelecimento físico, com a interface rodando em um totem de autoatendimento e o fluxo integrado ao funcionamento e à gestão do local, contando com a parceria do meu amigo e o apoio do proprietário do estabelecimento.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/69e61e4b-6716-49f7-90b7-b258f28ab605" alt="Equipe e proprietário junto ao totem de autoatendimento no estabelecimento" width="48%" />
+  <img src="https://github.com/user-attachments/assets/0288def5-5d18-48d5-9904-b78b47d9a14e" alt="Configuração e testes no totem com Ventoy" width="48%" />
+</p>
