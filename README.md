@@ -38,3 +38,5 @@ spring.jpa.hibernate.ddl-auto=update
 
 - **Jonathan Elias** ([@jonathan-elias-tito](https://github.com/jonathan-elias-tito))
 - **Kelvin** ([@Kel106914](https://github.com/Kel106914))
+##
+Implementação em Ambiente Real: O sistema foi implementado e testado em operação por um período em um estabelecimento físico, com interface rodando em totem de autoatendimento e fluxo integrado ao atendimento e gestão do local, contando com a parceria do meu amigo e o apoio do proprietário do estabelecimento.
