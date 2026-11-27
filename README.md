@@ -41,8 +41,4 @@ spring.jpa.hibernate.ddl-auto=update
 
 ## 🏪 Implementação em Ambiente Real
 
-O sistema foi implementado e testado em operação por um período em um estabelecimento físico, com a interface em execução num totem de autoatendimento e o fluxo integrado ao funcionamento e à gestão do local, contando com a colaboração do meu amigo e o apoio do proprietário do estabelecimento.
-
-![Equipe e dono do estabelecimento junto ao totem com o sistema](docs/923816c1-01c9-4cae-b0ca-bc95eb388a51.jpg)
-
-![Configuração no totem com Ventoy](docs/a2d288ff-cd89-4ad5-94c1-44093ee9dad0.jpg)
+O sistema foi implementado e testado em operação por um período em um estabelecimento físico, com a interface em execução num totem de autoatendimento e o fluxo integrado ao funcionamento e à gestão do local, contando com a colaboração do meu amigo e o apoio do proprietário do estabelecimento, as fotos para ver uma parte do processo estão em docs.
